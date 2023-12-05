@@ -22,6 +22,7 @@
 ## Entretanto com o pretexto de continuar a guerrilha os combatentes dos dois povos criaram um campeonato entre seus melhores pilotos para decidirem qual é o melhor.
 ## Fênix
 ##  Os fenixios são o povo proveniente do planeta Fênix, são filhos do Sol e seu planeta não pode ser aniquilado, pois ressurge das cinzas. É um planeta quen-te com um povo receptivo.
+![fe](https://github.com/Ruales7/PowerWings/assets/101647284/a2d7bb7d-baaa-467e-9e36-3f17606df330)
 
 
 
@@ -29,12 +30,14 @@
 # Nebulosa
 ## Nebúlicos, provenientes do planeta Nebulosa, são os filhos da Lua. Seu planeta é extremamente gélido, assim como sua população.
 
+![n](https://github.com/Ruales7/PowerWings/assets/101647284/3dce8d79-3bf7-4ad7-b50f-eeca92f10d9a)
 
 
 
 # ESTRUTURA NARRATIVA
 ## O jogo conta com uma CutScene, que ao iniciar o jogo abrirá uma tela ex-plicativa sobre o funcionamento do jogo como um tutorial e as regras do jogo. Nesta cena o jogador conhecerá o comandante amarelo que explicará seu objetivo de jogo como mostra o apêndice a seguir:
  
+![a](https://github.com/Ruales7/PowerWings/assets/101647284/b754bb67-de64-4ef0-bb81-6d0fa6860d23)
 
 
 
